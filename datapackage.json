@@ -278,7 +278,6 @@
         ],
         "mark": {
           "type": "line",
-          "point": true,
           "strokeWidth": 2.5
         },
         "encoding": {
@@ -322,9 +321,9 @@
                 "All other countries"
               ],
               "range": [
-                "#b45309",
                 "#111827",
-                "#9ca3af"
+                "#6b7280",
+                "#c4c8ce"
               ]
             },
             "legend": {
