@@ -1,0 +1,347 @@
+{
+  "name": "internet-shutdowns",
+  "title": "Internet Shutdowns by Country since 2016 (Access Now #KeepItOn)",
+  "description": "Governments cut or blocked the internet about 310 times in 2025, nearly four times as often as in 2016, and Myanmar overtook India in 2024 as the country with the most shutdowns. Every internet shutdown, throttling and platform block that Access Now's #KeepItOn coalition documented from 2016 to 2025, about 2,100 in all, with where, how long, what was cut and why, plus counts by country and year. Frozen snapshot of Access Now's data as updated on 31 March 2026.",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Package licence chosen by the publisher. Access Now publishes the STOP data as a public spreadsheet for anyone to view and download and states no licence; the records are facts. Credit: Access Now, #KeepItOn Shutdown Tracker Optimization Project (STOP).",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Access Now, #KeepItOn STOP data 2016-2025, public Google Sheet, sheet 'Combined (2016-2025)' (updated 31 March 2026)",
+      "path": "https://docs.google.com/spreadsheets/d/1DvPAuHNLp5BXGb0nnZDGNoiIwEeu2ogdXEIDvT4Hyfk/"
+    },
+    {
+      "title": "Access Now, #KeepItOn data page and methodology",
+      "path": "https://www.accessnow.org/keepiton-data/"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-20"
+  },
+  "status": "enriched",
+  "resources": [
+    {
+      "name": "shutdowns",
+      "path": "data/shutdowns.csv",
+      "title": "Internet shutdowns 2016-2025, one row per shutdown per year counted",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year in which the shutdown is counted. Access Now counts a shutdown in every year it is in force, so a long block appears once per year."
+          },
+          {
+            "name": "start_date",
+            "type": "date",
+            "description": "Date the shutdown began (YYYY-MM-DD); some long-running blocks began before 2016."
+          },
+          {
+            "name": "start_date_type",
+            "type": "string",
+            "description": "Whether the start date is Actual or Estimated; blank where not recorded."
+          },
+          {
+            "name": "end_date",
+            "type": "date",
+            "description": "Date the shutdown ended (YYYY-MM-DD); blank if ongoing or unknown. Two source end dates given only as a month (or with a note) are recorded as the stated day or the first of the month."
+          },
+          {
+            "name": "duration_days",
+            "type": "number",
+            "description": "Length of the shutdown in days, as recorded by Access Now (fractions are parts of a day); blank where not recorded or given only as text."
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "Ended, Ongoing or Unknown at the time Access Now recorded it; blank where not recorded."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country, as named by Access Now. A shutdown across several countries lists them separated by semicolons."
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "Access Now's world region."
+          },
+          {
+            "name": "area",
+            "type": "string",
+            "description": "Place affected, as recorded (for example Nationwide, or a state, district or city)."
+          },
+          {
+            "name": "geo_scope",
+            "type": "string",
+            "description": "How widely the shutdown reached: one city or village, several cities in one region, or several regions."
+          },
+          {
+            "name": "shutdown_type",
+            "type": "string",
+            "description": "Shutdown (access cut) or Throttle (speeds slowed), or both."
+          },
+          {
+            "name": "network",
+            "type": "string",
+            "description": "Networks affected: Mobile, Broadband, or both."
+          },
+          {
+            "name": "extent",
+            "type": "string",
+            "description": "Full network (all internet access) or Service-based (specific platforms blocked), or both."
+          },
+          {
+            "name": "ordered_by",
+            "type": "string",
+            "description": "Who ordered the shutdown, as recorded (for example Executive government, Local government, Judiciary)."
+          },
+          {
+            "name": "actual_cause",
+            "type": "string",
+            "description": "What Access Now judges was behind the shutdown (for example Protests, Conflict, Exam cheating, Elections)."
+          },
+          {
+            "name": "gov_justification",
+            "type": "string",
+            "description": "The reason the government gave, if any; Unknown where none was given."
+          },
+          {
+            "name": "election",
+            "type": "string",
+            "description": "Whether the shutdown was linked to an election. Yes, No or Unknown; blank where not recorded."
+          },
+          {
+            "name": "violence",
+            "type": "string",
+            "description": "Whether violence was reported alongside the shutdown. Yes, No or Unknown; blank where not recorded."
+          },
+          {
+            "name": "facebook_affected",
+            "type": "string",
+            "description": "Whether Facebook was blocked. Yes, No or Unknown; blank where not recorded."
+          },
+          {
+            "name": "twitter_affected",
+            "type": "string",
+            "description": "Whether Twitter (X) was blocked. Yes, No or Unknown; blank where not recorded."
+          },
+          {
+            "name": "whatsapp_affected",
+            "type": "string",
+            "description": "Whether WhatsApp was blocked. Yes, No or Unknown; blank where not recorded."
+          },
+          {
+            "name": "instagram_affected",
+            "type": "string",
+            "description": "Whether Instagram was blocked. Yes, No or Unknown; blank where not recorded."
+          },
+          {
+            "name": "telegram_affected",
+            "type": "string",
+            "description": "Whether Telegram was blocked. Yes, No or Unknown; blank where not recorded."
+          },
+          {
+            "name": "other_services_affected",
+            "type": "string",
+            "description": "Other platforms or services blocked, as recorded."
+          },
+          {
+            "name": "sms_affected",
+            "type": "string",
+            "description": "Whether text messaging (SMS) was cut. Yes, No or Unknown; blank where not recorded."
+          },
+          {
+            "name": "phone_calls_affected",
+            "type": "string",
+            "description": "Whether phone calls were cut. Yes, No or Unknown; blank where not recorded."
+          },
+          {
+            "name": "description",
+            "type": "string",
+            "description": "Access Now's short description of the event."
+          },
+          {
+            "name": "sources",
+            "type": "string",
+            "description": "Links to the reports Access Now relied on, separated by semicolons."
+          }
+        ]
+      }
+    },
+    {
+      "name": "shutdowns-by-country",
+      "path": "data/shutdowns-by-country.csv",
+      "title": "Internet shutdowns per country and year, 2016-2025",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "country",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country, as named by Access Now."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year counted."
+          },
+          {
+            "name": "shutdowns",
+            "type": "integer",
+            "description": "Number of shutdowns counted in that country that year; one spanning several countries counts in each."
+          }
+        ]
+      }
+    },
+    {
+      "name": "shutdowns-by-year",
+      "path": "data/shutdowns-by-year.csv",
+      "title": "Internet shutdowns worldwide per year, 2016-2025",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year counted."
+          },
+          {
+            "name": "shutdowns",
+            "type": "integer",
+            "description": "Shutdowns counted worldwide that year."
+          },
+          {
+            "name": "countries",
+            "type": "integer",
+            "description": "Number of countries with at least one shutdown that year."
+          },
+          {
+            "name": "full_network_shutdowns",
+            "type": "integer",
+            "description": "Shutdowns that cut all internet access, rather than only blocking particular platforms."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "myanmar-india",
+      "title": "Myanmar overtook India in 2024 as the country with the most internet shutdowns",
+      "description": "Internet shutdowns counted per year, Myanmar, India and all other countries combined, 2016 to 2025 (Access Now #KeepItOn STOP data, March 2026).",
+      "resources": [
+        "shutdowns-by-country"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 320,
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "datum.country == 'India' || datum.country == 'Myanmar' ? datum.country : 'All other countries'",
+            "as": "group"
+          },
+          {
+            "aggregate": [
+              {
+                "op": "sum",
+                "field": "shutdowns",
+                "as": "n"
+              }
+            ],
+            "groupby": [
+              "yr",
+              "group"
+            ]
+          }
+        ],
+        "mark": {
+          "type": "line",
+          "point": true,
+          "strokeWidth": 2.5
+        },
+        "encoding": {
+          "x": {
+            "field": "yr",
+            "type": "quantitative",
+            "axis": {
+              "title": "Year",
+              "format": "d",
+              "tickCount": 10
+            },
+            "scale": {
+              "domainMin": 2016,
+              "nice": false
+            }
+          },
+          "y": {
+            "field": "n",
+            "type": "quantitative",
+            "axis": {
+              "title": "Internet shutdowns counted"
+            },
+            "scale": {
+              "domainMin": 0
+            }
+          },
+          "color": {
+            "field": "group",
+            "type": "nominal",
+            "title": null,
+            "scale": {
+              "domain": [
+                "Myanmar",
+                "India",
+                "All other countries"
+              ],
+              "range": [
+                "#b45309",
+                "#111827",
+                "#9ca3af"
+              ]
+            },
+            "legend": {
+              "orient": "top"
+            }
+          },
+          "tooltip": [
+            {
+              "field": "group",
+              "title": "Country"
+            },
+            {
+              "field": "yr",
+              "title": "Year",
+              "format": "d"
+            },
+            {
+              "field": "n",
+              "title": "Shutdowns"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

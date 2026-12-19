@@ -1,0 +1,382 @@
+country,year,shutdowns
+Afghanistan,2021,1
+Afghanistan,2022,2
+Afghanistan,2024,1
+Afghanistan,2025,4
+Albania,2025,1
+Algeria,2016,1
+Algeria,2017,1
+Algeria,2018,1
+Algeria,2019,6
+Algeria,2020,1
+Algeria,2021,1
+Algeria,2022,1
+Algeria,2023,1
+Algeria,2024,1
+Algeria,2025,1
+Angola,2025,1
+Armenia,2022,1
+Azerbaijan,2020,1
+Azerbaijan,2022,1
+Azerbaijan,2023,5
+Azerbaijan,2024,2
+Bahrain,2016,1
+Bahrain,2024,1
+Bangladesh,2016,1
+Bangladesh,2018,5
+Bangladesh,2019,3
+Bangladesh,2020,1
+Bangladesh,2021,2
+Bangladesh,2022,6
+Bangladesh,2023,3
+Bangladesh,2024,5
+Belarus,2017,1
+Belarus,2020,2
+Belarus,2024,1
+Belarus,2025,2
+Benin,2019,2
+Brazil,2016,2
+Brazil,2022,1
+Brazil,2023,1
+Brazil,2024,1
+Burkina Faso,2021,1
+Burkina Faso,2022,2
+Burundi,2020,1
+Burundi,2024,1
+Cambodia,2025,2
+Cameroon,2017,2
+Cameroon,2018,1
+Cameroon,2019,1
+Cameroon,2025,4
+Central African Republic,2025,1
+Chad,2016,1
+Chad,2018,2
+Chad,2019,1
+Chad,2020,2
+Chad,2021,2
+Chad,2024,2
+Chad,2025,1
+China,2017,1
+China,2019,1
+China,2021,2
+China,2022,2
+China,2023,2
+China,2024,2
+China,2025,2
+Comoros,2024,1
+Congo,2021,1
+Congo (Democratic Republic of the),2016,1
+Congo (Democratic Republic of the),2017,2
+Congo (Democratic Republic of the),2018,3
+Congo (Democratic Republic of the),2019,1
+Congo (Democratic Republic of the),2025,2
+Cuba,2020,1
+Cuba,2021,4
+Cuba,2022,2
+Cuba,2023,1
+Cuba,2024,1
+Côte d'Ivoire,2018,1
+Ecuador,2019,2
+Ecuador,2020,1
+Egypt,2016,2
+Egypt,2019,1
+Egypt,2020,1
+El Salvador,2024,2
+Equatorial Guinea,2017,2
+Equatorial Guinea,2024,1
+Equatorial Guinea,2025,1
+Eritrea,2019,1
+Eswatini,2021,2
+Ethiopia,2016,3
+Ethiopia,2017,2
+Ethiopia,2018,6
+Ethiopia,2019,4
+Ethiopia,2020,5
+Ethiopia,2021,3
+Ethiopia,2022,1
+Ethiopia,2023,4
+Ethiopia,2024,2
+Ethiopia,2025,2
+Gabon,2016,1
+Gabon,2019,1
+Gabon,2021,1
+Gabon,2023,1
+Gambia,2016,1
+Guinea,2020,2
+Guinea,2023,2
+Guinea,2024,1
+Guinea,2025,2
+Guinea-Bissau,2024,1
+Guinea-Bissau,2025,1
+India,2016,30
+India,2017,69
+India,2018,134
+India,2019,121
+India,2020,108
+India,2021,108
+India,2022,85
+India,2023,116
+India,2024,84
+India,2025,65
+Indonesia,2016,1
+Indonesia,2017,1
+Indonesia,2018,2
+Indonesia,2019,4
+Indonesia,2020,1
+Indonesia,2021,3
+Indonesia,2022,1
+Indonesia,2023,1
+Indonesia,2024,1
+Indonesia,2025,2
+Iran (Islamic Republic of),2016,1
+Iran (Islamic Republic of),2017,4
+Iran (Islamic Republic of),2018,3
+Iran (Islamic Republic of),2019,6
+Iran (Islamic Republic of),2020,4
+Iran (Islamic Republic of),2021,8
+Iran (Islamic Republic of),2022,21
+Iran (Islamic Republic of),2023,36
+Iran (Islamic Republic of),2024,5
+Iran (Islamic Republic of),2025,11
+Iraq,2016,2
+Iraq,2017,4
+Iraq,2018,7
+Iraq,2019,8
+Iraq,2020,1
+Iraq,2021,2
+Iraq,2022,1
+Iraq,2023,6
+Iraq,2024,5
+Iraq,2025,7
+Israel,2024,1
+Jordan,2019,1
+Jordan,2020,3
+Jordan,2021,4
+Jordan,2022,4
+Jordan,2023,3
+Jordan,2024,4
+Jordan,2025,5
+Kazakhstan,2018,1
+Kazakhstan,2019,3
+Kazakhstan,2021,2
+Kazakhstan,2022,2
+Kazakhstan,2024,1
+Kenya,2020,2
+Kenya,2023,1
+Kenya,2024,2
+Kenya,2025,3
+Kyrgyzstan,2020,1
+Kyrgyzstan,2024,1
+Kyrgyzstan,2025,1
+Laos,2024,1
+Latvia,2022,1
+Latvia,2023,1
+Latvia,2024,1
+Latvia,2025,1
+Lebanon,2019,1
+Lebanon,2020,1
+Lebanon,2021,1
+Lebanon,2022,1
+Lebanon,2023,1
+Lebanon,2024,1
+Lebanon,2025,1
+Liberia,2019,1
+Libya,2016,1
+Libya,2022,4
+Libya,2023,3
+Libya,2025,1
+Lithuania,2025,1
+Malawi,2019,1
+Malaysia,2024,1
+Malaysia,2025,1
+Mali,2016,1
+Mali,2018,2
+Mali,2020,2
+Mauritania,2019,1
+Mauritania,2023,2
+Mauritania,2024,2
+Mauritius,2024,1
+Montenegro,2016,1
+Morocco,2016,1
+Morocco,2017,1
+Mozambique,2023,1
+Mozambique,2024,2
+Myanmar,2019,2
+Myanmar,2020,2
+Myanmar,2021,15
+Myanmar,2022,8
+Myanmar,2023,37
+Myanmar,2024,86
+Myanmar,2025,95
+Nepal,2023,1
+Nepal,2024,1
+Nepal,2025,2
+New Caledonia,2024,1
+Nicaragua,2018,1
+Niger,2021,1
+Nigeria,2018,1
+Nigeria,2021,2
+Nigeria,2022,2
+Nigeria,2023,1
+Nigeria,2024,2
+Nigeria,2025,2
+North Korea,2016,1
+North Korea,2017,1
+Oman,2021,1
+Oman,2022,2
+Oman,2023,2
+Oman,2024,2
+Oman,2025,2
+Pakistan,2016,9
+Pakistan,2017,11
+Pakistan,2018,13
+Pakistan,2019,7
+Pakistan,2020,4
+Pakistan,2021,3
+Pakistan,2022,4
+Pakistan,2023,8
+Pakistan,2024,22
+Pakistan,2025,20
+"Palestine, State of",2021,1
+"Palestine, State of",2023,16
+"Palestine, State of",2024,6
+"Palestine, State of",2025,7
+Panama,2025,2
+Papua New Guinea,2025,1
+Philippines,2017,1
+Philippines,2018,2
+Qatar,2020,1
+Qatar,2021,1
+Qatar,2022,1
+Qatar,2023,1
+Qatar,2024,1
+Qatar,2025,1
+Russian Federation,2018,2
+Russian Federation,2019,3
+Russian Federation,2021,1
+Russian Federation,2022,2
+Russian Federation,2023,3
+Russian Federation,2024,13
+Russian Federation,2025,19
+Rwanda,2024,1
+Saudi Arabia,2016,1
+Saudi Arabia,2017,1
+Saudi Arabia,2018,1
+Saudi Arabia,2019,1
+Saudi Arabia,2020,1
+Saudi Arabia,2021,1
+Saudi Arabia,2022,1
+Saudi Arabia,2023,1
+Saudi Arabia,2024,1
+Saudi Arabia,2025,1
+Senegal,2021,1
+Senegal,2023,4
+Senegal,2024,3
+Sierra Leone,2018,1
+Sierra Leone,2022,2
+Somaliland,2017,1
+Somaliland,2022,1
+Somaliland,2023,1
+South Korea,2018,1
+South Sudan,2021,1
+South Sudan,2025,1
+Sri Lanka,2018,1
+Sri Lanka,2019,3
+Sri Lanka,2022,1
+Sudan,2018,1
+Sudan,2019,3
+Sudan,2020,2
+Sudan,2021,5
+Sudan,2022,4
+Sudan,2023,2
+Sudan,2024,5
+Sudan,2025,3
+Suriname,2023,1
+Syrian Arab Republic,2016,4
+Syrian Arab Republic,2017,3
+Syrian Arab Republic,2018,1
+Syrian Arab Republic,2019,2
+Syrian Arab Republic,2020,2
+Syrian Arab Republic,2021,2
+Syrian Arab Republic,2022,1
+Syrian Arab Republic,2023,2
+Syrian Arab Republic,2024,3
+Syrian Arab Republic,2025,3
+Tajikistan,2019,2
+Tajikistan,2021,2
+Tajikistan,2022,2
+"Tanzania, United Republic of",2020,1
+"Tanzania, United Republic of",2023,2
+"Tanzania, United Republic of",2024,4
+"Tanzania, United Republic of",2025,8
+Togo,2017,1
+Togo,2018,1
+Togo,2020,3
+Togo,2025,1
+Tunisia,2022,1
+Turkey,2016,6
+Turkey,2017,1
+Turkey,2018,2
+Turkey,2019,3
+Turkey,2020,2
+Turkey,2021,1
+Turkey,2022,2
+Turkey,2023,2
+Turkey,2024,3
+Turkey,2025,5
+Turkmenistan,2021,2
+Turkmenistan,2022,4
+Turkmenistan,2023,2
+Turkmenistan,2024,1
+Turkmenistan,2025,1
+Uganda,2016,2
+Uganda,2020,1
+Uganda,2021,3
+Uganda,2022,1
+Uganda,2023,1
+Uganda,2024,2
+Uganda,2025,1
+Ukraine,2017,1
+Ukraine,2018,1
+Ukraine,2019,1
+Ukraine,2020,1
+Ukraine,2021,1
+Ukraine,2022,23
+Ukraine,2023,9
+Ukraine,2024,8
+Ukraine,2025,4
+United Arab Emirates,2016,1
+United Arab Emirates,2017,1
+United Arab Emirates,2018,1
+United Arab Emirates,2019,1
+United Arab Emirates,2020,1
+United Arab Emirates,2021,1
+United Arab Emirates,2022,1
+United Arab Emirates,2023,1
+United Arab Emirates,2024,1
+United Arab Emirates,2025,1
+United Kingdom,2019,1
+United States of America,2025,1
+Uzbekistan,2016,1
+Uzbekistan,2021,1
+Uzbekistan,2022,2
+Venezuela (Bolivarian Republic of),2019,12
+Venezuela (Bolivarian Republic of),2020,2
+Venezuela (Bolivarian Republic of),2023,1
+Venezuela (Bolivarian Republic of),2024,2
+Venezuela (Bolivarian Republic of),2025,3
+Viet Nam,2016,2
+Viet Nam,2020,1
+Viet Nam,2025,1
+Yemen,2017,1
+Yemen,2018,7
+Yemen,2019,11
+Yemen,2020,6
+Yemen,2021,2
+Yemen,2022,1
+Yemen,2024,2
+Yemen,2025,3
+Zambia,2021,1
+Zimbabwe,2016,1
+Zimbabwe,2019,1
+Zimbabwe,2022,1
