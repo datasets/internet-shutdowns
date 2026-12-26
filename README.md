@@ -1,4 +1,4 @@
-Governments cut or blocked the internet about 310 times in 2025, nearly four times as often as in 2016, when the count began. India led every year until 2024, when Myanmar overtook it: Myanmar had 95 shutdowns in 2025, most of them ordered by its military junta, against India's 65. This dataset lists every internet shutdown, slowdown and platform block that Access Now and its #KeepItOn coalition documented from 2016 to 2025, about 2,100 in all, with where it happened, how long it lasted, what was cut and the reason given, plus counts by country and year.
+The internet was cut or blocked about 310 times in 2025, mostly by governments and armies, nearly four times as often as in 2016, when the count began. India led every year until 2024, when Myanmar overtook it: Myanmar had 95 shutdowns in 2025, most of them ordered by its military junta, against India's 65. This dataset lists every internet shutdown, slowdown and platform block that Access Now and its #KeepItOn coalition documented from 2016 to 2025, about 2,100 in all, with where it happened, how long it lasted, what was cut and the reason given, plus counts by country and year.
 
 ## What stands out
 
